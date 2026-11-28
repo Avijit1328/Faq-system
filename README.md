@@ -1,4 +1,4 @@
-# FAQ Portal — Vicharanashala Internship
+# FAQ Portal
 
 A full-stack FAQ and community Q&A platform with AI-powered duplicate detection, role-based access, and gamification.
 
